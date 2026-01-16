@@ -1,0 +1,29 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<PM25_AQI &le; 50.5<br/>gini = 0.54<br/>samples = 100.0%<br/>value = [0.4, 0.55, 0.0, 0.05]<br/>class = Moderado>, fillcolor="#d3f9d0"] ;
+1 [label=<Hora &le; 13.5<br/>gini = 0.0<br/>samples = 40.4%<br/>value = [1.0, 0.0, 0.0, 0.0]<br/>class = Bueno>, fillcolor="#e58139"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<O3_AQI &le; 50.5<br/>gini = 0.0<br/>samples = 19.0%<br/>value = [1.0, 0.0, 0.0, 0.0]<br/>class = Bueno>, fillcolor="#e58139"] ;
+1 -> 2 ;
+3 [label=<gini = 0.0<br/>samples = 19.0%<br/>value = [1.0, 0.0, 0.0, 0.0]<br/>class = Bueno>, fillcolor="#e58139"] ;
+2 -> 3 ;
+4 [label=<gini = 0.0<br/>samples = 0.0%<br/>value = [0.0, 1.0, 0.0, 0.0]<br/>class = Moderado>, fillcolor="#47e539"] ;
+2 -> 4 ;
+5 [label=<gini = 0.0<br/>samples = 21.4%<br/>value = [1.0, 0.0, 0.0, 0.0]<br/>class = Bueno>, fillcolor="#e58139"] ;
+1 -> 5 ;
+6 [label=<NO2_AQI &le; 19.5<br/>gini = 0.15<br/>samples = 59.6%<br/>value = [0.0, 0.92, 0.01, 0.08]<br/>class = Moderado>, fillcolor="#58e74b"] ;
+0 -> 6 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+7 [label=<CO_AQI &le; 11.5<br/>gini = 0.11<br/>samples = 51.3%<br/>value = [0.0, 0.94, 0.0, 0.05]<br/>class = Moderado>, fillcolor="#52e745"] ;
+6 -> 7 ;
+8 [label=<gini = 0.08<br/>samples = 46.6%<br/>value = [0.0, 0.96, 0.0, 0.04]<br/>class = Moderado>, fillcolor="#4fe642"] ;
+7 -> 8 ;
+9 [label=<gini = 0.32<br/>samples = 4.7%<br/>value = [0.0, 0.8, 0.01, 0.18]<br/>class = Moderado>, fillcolor="#74eb69"] ;
+7 -> 9 ;
+10 [label=<CO_AQI &le; 12.5<br/>gini = 0.39<br/>samples = 8.3%<br/>value = [0.0, 0.75, 0.03, 0.22]<br/>class = Moderado>, fillcolor="#83ed79"] ;
+6 -> 10 ;
+11 [label=<gini = 0.27<br/>samples = 5.5%<br/>value = [0.0, 0.84, 0.01, 0.15]<br/>class = Moderado>, fillcolor="#69ea5e"] ;
+10 -> 11 ;
+12 [label=<gini = 0.53<br/>samples = 2.8%<br/>value = [0.0, 0.57, 0.05, 0.38]<br/>class = Moderado>, fillcolor="#c6f7c2"] ;
+10 -> 12 ;
+}
